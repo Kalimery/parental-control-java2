@@ -24,7 +24,6 @@ public class Parent {
 
     public void displayInfo() {
         System.out.println("Parent: " + name + " | Email: " + email);
-
         if (adolescents.isEmpty()) {
             System.out.println("  No adolescents linked.");
         } else {
@@ -44,5 +43,14 @@ public class Parent {
     public void triggerSecurityAlert(Adolescent a, String type) {
         System.out.println("[ALERT] Security risk detected for " + a.getName() +
                 " via " + type.toUpperCase());
+    }
+
+  
+    public String getName() {
+        return name;
+    }
+
+    public String getEmail() {
+        return email;
     }
 }

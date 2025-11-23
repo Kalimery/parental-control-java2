@@ -18,9 +18,17 @@ public class Settings {
         this.notificationsEnabled = notificationsEnabled;
     }
 
-    public void displaySettings() {
-        System.out.println("Settings:");
-        System.out.println("  - Night Mode: " + (nightMode ? "ON" : "OFF"));
-        System.out.println("  - Notifications: " + (notificationsEnabled ? "ON" : "OFF"));
+    // Method to get settings info for GUI display
+    public String getSettingsInfo() {
+        return "Settings:\n - Night Mode: " + (nightMode ? "ON" : "OFF") +
+               "\n - Notifications: " + (notificationsEnabled ? "ON" : "OFF");
+    }
+
+    public boolean isNightMode() {
+        return nightMode;
+    }
+
+    public boolean isNotificationsEnabled() {
+        return notificationsEnabled;
     }
 }

@@ -24,8 +24,16 @@ public class Device implements Controllable {
         System.out.println("Restrictions removed from device: " + name);
     }
 
-    public void showDeviceInfo() {
-        System.out.println("Device: " + name + " | OS: " + os +
-                " | Restricted: " + (restricted ? "YES" : "NO"));
+    // Method to get device info for GUI display
+    public String getDeviceInfo() {
+        return "Device: " + name + " | OS: " + os + " | Restricted: " + (restricted ? "YES" : "NO");
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public String getOs() {
+        return os;
     }
 }
